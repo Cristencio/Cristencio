@@ -8,8 +8,8 @@
 - Assinaturas ( dev by Me.,  Powered by Cpn.)
 
 
-Email: nhavenecristencio@gmail.com 
-Github: https://github.com/Cristencio/
-Linkedin: https://www.linkedin.com/in/crisnhavene/
-IG:
+- Email: nhavenecristencio@gmail.com
+- vGithub: https://github.com/Cristencio/
+-  Linkedin: https://www.linkedin.com/in/crisnhavene/
+-  IG:
  
